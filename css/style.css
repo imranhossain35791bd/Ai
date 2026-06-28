@@ -1,0 +1,83 @@
+/* All common css start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul, ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* All common css End */
+
+/* Base Styles */
+body {
+    background-color: #16191E !important;
+    font-family: sans-serif;
+}
+
+/* Custom Navbar Styles */
+.bg-custom {
+    background-color: #16191E !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #00ADB5 !important; /* আপনার কাঙ্ক্ষিত সায়ান কালার */
+}
+
+/* Accent Colors & Buttons */
+.text-accent {
+    color: #00ADB5 !important;
+}
+
+.btn-accent {
+    background-color: #00ADB5 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+}
+
+.btn-accent:hover {
+    background-color: #008f96 !important;
+}
+
+.btn-dark-custom {
+    background-color: #222831 !important;
+    color: #fff !important;
+    border: none !important;
+}
+
+/* Card & Form Inputs */
+.bg-card {
+    background-color: #21252C !important;
+    border-radius: 12px !important;
+}
+
+.bg-dark-input {
+    background-color: #2C323F !important;
+    color: #fff !important;
+}
+
+.bg-dark-input::placeholder {
+    color: #6C757D !important;
+}
+
+.bg-dark-input:focus {
+    background-color: #2C323F !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 0.25rem rgba(0, 173, 181, 0.25) !important;
+}
